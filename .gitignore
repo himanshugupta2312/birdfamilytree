@@ -1,0 +1,8 @@
+raw/
+archive/
+site-after/
+*.log
+my-birds-tree.png
+__pycache__/
+*.mp4
+Recording*
